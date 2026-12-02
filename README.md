@@ -29,7 +29,8 @@ Aplicação web estática e interativa para exploração, visualização e repli
 ### 4. Classificação
 
 - **Definições Operacionais**: Fórmulas e notas conceituais sobre taxas de retorno brutas, ganho de capital, toggle F7 e variações de liquidez.
-- **Mapeamento dos Países por Grupo**: Relação nominal e transparente de todos os 191 países mapeados nas 6 categorias do sistema monetário internacional (FMI Table A4.1.2 - 2025), com busca dinâmica por nome ou código ISO-3.
+- **Referências Bibliográficas da Classificação**: Citação completa do relatório *Global Economic Prospects, January 2026* (World Bank, 2026, cap. 4: *"Frontier Market Economies: Promise, Performance, and Prospects"*, Annex 4.1, Table A4.1.2 — 2025 sample; DOI: `10.1596/978-1-4648-2267-4`), combinada à delimitação de economias avançadas do FMI (*World Economic Outlook*) e ao refinamento estrutural europeu de Baldwin & Wyplosz (2019).
+- **Mapeamento dos Países por Grupo**: Relação nominal e transparente de todos os 190 países mapeados nas 9 categorias estruturais do sistema monetário internacional, com busca dinâmica por nome ou código ISO-3.
 
 ### 5. Segmentação Estrutural de Países
 

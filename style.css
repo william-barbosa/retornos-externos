@@ -645,6 +645,74 @@ body {
   margin-top: 0;
 }
 
+/* Seção de Referências Bibliográficas da Classificação */
+.referencias-section {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.referencias-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.referencias-list li {
+  display: grid;
+  grid-template-columns: 175px 1fr;
+  align-items: baseline;
+  gap: 0.85rem;
+  background-color: #f8fafc;
+  border: 1px solid var(--border-color);
+  border-left: 3px solid var(--accent-color);
+  border-radius: 6px;
+  padding: 0.7rem 0.95rem;
+  font-size: 0.83rem;
+  line-height: 1.5;
+  color: var(--text-main);
+}
+
+@media (max-width: 768px) {
+  .referencias-list li {
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
+  }
+}
+
+.referencia-tag {
+  display: inline-block;
+  width: fit-content;
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: var(--accent-color);
+  background: #eff6ff;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+}
+
+.referencias-list a {
+  color: var(--accent-color);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.referencias-list a:hover {
+  text-decoration: underline;
+}
+
+.referencia-nota {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
 /* Seção de Mapeamento dos Países */
 .classificacao-paises-section {
   background-color: var(--bg-card);

@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Retornos externos por período, grupo e país</title>
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
   <!-- SheetJS para exportação real em Excel .xlsx -->
   <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
   <!-- Chart.js para visualização anual interativa -->
@@ -370,24 +370,51 @@
             <div class="metodologia-card">
               <div class="metodologia-badge">Segmentação</div>
               <h4>Hierarquia Estrutural de Países</h4>
-              <p>Segmentação baseada no FMI (Tabela A4.1.2 - 2025) e na literatura de integração europeia (Baldwin &amp; Wyplosz, 2019):</p>
+              <p>Bloco avançado (FMI, <em>WEO</em>) refinado com base em Baldwin &amp; Wyplosz (2019) e periferia classificada segundo <em>Global Economic Prospects, January 2026</em> (World Bank, 2026, Table A4.1.2 — 2025 sample):</p>
               <p style="font-size: 0.8rem; margin-top: 0.3rem;">
                 <strong>USA:</strong> Polo hegemônico.<br>
                 <strong>AEs (G7 exc-USA):</strong> Núcleo avançado do G7.<br>
                 <strong>AEs Centrais:</strong> Economias maduras de moeda forte.<br>
                 <strong>Periferia Europeia:</strong> Transição do Leste e Sul da Europa.<br>
-                <strong>Centros Financeiros:</strong> Arbitragem fiscal e <em>Phantom FDI</em>.
+                <strong>Centros Financeiros:</strong> Arbitragem fiscal e <em>Phantom FDI</em>.<br>
+                <strong>Emerging, Frontier &amp; Other Developing:</strong> Periferia por grau de acesso financeiro internacional.
               </p>
             </div>
           </div>
         </div>
 
-        <!-- Seção 2: Mapeamento de Países por Grupo -->
+        <!-- Seção 2: Referências Bibliográficas da Classificação -->
+        <div class="referencias-section">
+          <h3 class="section-title">Referências Bibliográficas da Classificação</h3>
+          <p class="section-subtitle">Obras e relatórios de referência utilizados na construção e no refinamento dos grupos estruturais de países</p>
+          <ul class="referencias-list">
+            <li>
+              <span class="referencia-tag">Periferia (EM / FM / ODE)</span>
+              <div>
+                <strong>World Bank (2026).</strong> &ldquo;Frontier Market Economies: Promise, Performance, and Prospects.&rdquo; In: <em>Global Economic Prospects, January 2026</em>, Chapter 4 (Annex 4.1, <strong>Table A4.1.2</strong>: <em>Classification of frontier markets, emerging markets, and other developing economies: 2025 sample</em>, p. 42). Washington, DC: World Bank. DOI: <a href="https://doi.org/10.1596/978-1-4648-2267-4" target="_blank" rel="noopener noreferrer">10.1596/978-1-4648-2267-4</a>.
+              </div>
+            </li>
+            <li>
+              <span class="referencia-tag">Periferia Europeia</span>
+              <div>
+                <strong>Baldwin, R. E., &amp; Wyplosz, C. (2019).</strong> <em>The Economics of European Integration</em> (6th ed.). London: McGraw-Hill Education. <span class="referencia-nota">(Base para a separação estrutural entre o núcleo europeu e as economias do Sul da Zona do Euro e de transição do Leste Europeu).</span>
+              </div>
+            </li>
+            <li>
+              <span class="referencia-tag">Economias Avançadas</span>
+              <div>
+                <strong>International Monetary Fund &mdash; IMF (2025).</strong> <em>World Economic Outlook (WEO): Statistical Appendix &mdash; Country Classification</em>. Washington, DC: IMF. <span class="referencia-nota">(Delimitação inicial do bloco de Economias Avançadas, desagregado em USA, G7 exc-USA, AEs Centrais, Periferia Europeia e Centros Financeiros).</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Seção 3: Mapeamento de Países por Grupo -->
         <div class="classificacao-paises-section">
           <div class="classificacao-header">
             <div>
               <h3 class="section-title">Mapeamento dos Países por Grupo Estrutural</h3>
-              <p class="section-subtitle">Classificação dos países do sistema monetário internacional (FMI Table A4.1.2 - 2025 refinada com base em Baldwin &amp; Wyplosz, 2019)</p>
+              <p class="section-subtitle">Classificação dos 190 países do sistema monetário internacional &mdash; World Bank, <em>Global Economic Prospects, January 2026</em> (Table A4.1.2, amostra 2025), FMI (<em>WEO</em>) e Baldwin &amp; Wyplosz (2019)</p>
             </div>
             <div class="busca-paises-box">
               <input type="text" id="input-busca-classificacao" class="form-input" placeholder="Buscar país ou código ISO (ex: BRA, Brasil, Chile)...">
@@ -423,7 +450,7 @@
   <!-- Fallback de dados para abertura offline direta via file:/// -->
   <script src="data/dados.js?v=4"></script>
   <!-- Lógica da Aplicação -->
-  <script src="app.js?v=5"></script>
+  <script src="app.js?v=6"></script>
 
 </body>
 

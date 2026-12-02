@@ -82,7 +82,7 @@ if (!file.exists(il_path)) {
 }
 IL <- readRDS(il_path)
 
-# Definição dos grupos estruturais (TABLE A4.1.2 - 2025 refinada estruturalmente)
+# Definição dos grupos estruturais (World Bank, Global Economic Prospects, Jan. 2026, Table A4.1.2 - 2025 sample; FMI WEO; Baldwin & Wyplosz, 2019)
 USA <- tibble(País = "United States", Tipo = "USA")
 
 AEs_g7 <- tibble(

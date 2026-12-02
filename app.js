@@ -1224,13 +1224,13 @@
 
     const descricoesGrupos = {
       "USA": "Estados Unidos — polo emissor da moeda de reserva global e centro hegemônico do sistema monetário internacional (privilégio exorbitante).",
-      "AEs (G7 exc-USA)": "G7 sem Estados Unidos (Canadá, França, Alemanha, Itália, Japão, Reino Unido) — economias avançadas centrais de grande porte.",
-      "AEs Centrais": "Economias avançadas maduras fora do G7 (Holanda, Suíça, Austrália, Suécia, Noruega, Dinamarca, Coreia do Sul, Cingapura, etc.) com moedas fortes, alta renda e credoras líquidas.",
+      "AEs (G7 exc-USA)": "G7 sem Estados Unidos (Canadá, França, Alemanha, Itália, Japão, Reino Unido) — economias avançadas centrais de grande porte (FMI, WEO).",
+      "AEs Centrais": "Economias avançadas maduras fora do G7 (Holanda, Suíça, Austrália, Suécia, Noruega, Dinamarca, Coreia do Sul, Cingapura, etc.) com moedas fortes, alta renda e credoras líquidas (FMI, WEO).",
       "Periferia Europeia": "Economias de transição ex-socialistas do Leste Europeu e periferia sul da Zona do Euro (Baldwin & Wyplosz, 2019) com dependência de capital externo.",
       "Centros Financeiros": "Enclaves e centros de arbitragem fiscal / Phantom FDI (Luxemburgo, Irlanda, Chipre, Malta, Hong Kong, etc.) com balanços externos desproporcionais ao PIB.",
-      "Emerging Markets": "Economias emergentes integradas aos fluxos globais de capital com vulnerabilidades financeiras e cambiais típicas da periferia.",
-      "Frontier Markets": "Mercados de fronteira com menor profundidade de mercado, maior restrição externa e vulnerabilidade a choques de liquidez.",
-      "Other Developing": "Demais economias em desenvolvimento e de menor renda relativa do sistema internacional.",
+      "Emerging Markets": "Economias emergentes integradas aos fluxos globais de capital com vulnerabilidades financeiras e cambiais típicas da periferia (World Bank, Global Economic Prospects, Jan. 2026, Table A4.1.2).",
+      "Frontier Markets": "Mercados de fronteira com menor profundidade de mercado, maior restrição externa e vulnerabilidade a choques de liquidez (World Bank, Global Economic Prospects, Jan. 2026, Table A4.1.2).",
+      "Other Developing": "Demais economias em desenvolvimento e de menor renda relativa do sistema internacional (World Bank, Global Economic Prospects, Jan. 2026, Table A4.1.2).",
       "Outros": "Economias com regimes contábeis específicos ou descontinuidades severas de dados na série histórica."
     };
 
